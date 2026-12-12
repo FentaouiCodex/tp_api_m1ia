@@ -1,6 +1,10 @@
-# API de réservation de créneaux
+## Binôme :
 
-Binôme : Yassine Fentaoui et Bilal Sghir
+* Yassine FENTAOUI
+
+* Bilal SGHIR
+
+# API de réservation de créneaux
 
 TP final Node.js. L'objectif est de créer une petite API REST pour créer un compte, se connecter avec un token et réserver des créneaux horaires. Tout est stocké en mémoire (pas de base de données).
 
